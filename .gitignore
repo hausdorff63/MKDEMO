@@ -130,3 +130,4 @@ dmypy.json
 /venv/
 /.venv/
 .DS_Store
+git status
